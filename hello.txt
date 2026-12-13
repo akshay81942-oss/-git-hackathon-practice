@@ -1,0 +1,5 @@
+Hello GitHub!
+
+I am learning Git and GitHub for my first hackathon.
+
+My goal is to become better at collaboration and development.
